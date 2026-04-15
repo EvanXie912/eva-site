@@ -1,0 +1,291 @@
+export default function EvaBoatMatWebsite() {
+  const features = [
+    {
+      title: "Custom CNC Cut",
+      description:
+        "Precision-cut EVA boat flooring for fishing boats, center consoles, pontoons, jet skis, and yacht decks.",
+    },
+    {
+      title: "Marine Grade EVA",
+      description:
+        "UV-resistant, non-slip, shock-absorbing, and easy to clean for long-term outdoor marine use.",
+    },
+    {
+      title: "OEM & Dealer Support",
+      description:
+        "Ideal for installers, boat detail shops, dealers, and marine customization businesses.",
+    },
+  ];
+
+  const products = [
+    {
+      name: "Full Deck Kit",
+      spec: "Custom templated / CNC cut",
+      use: "Wake boats, center consoles, yachts",
+    },
+    {
+      name: "Swim Platform Kit",
+      spec: "Peel-and-stick marine backing",
+      use: "Stern platform upgrades",
+    },
+    {
+      name: "Jet Ski Mat Set",
+      spec: "High-grip EVA pattern",
+      use: "PWC and compact watercraft",
+    },
+    {
+      name: "Logo & Routed Design",
+      spec: "Layered colors / engraved finish",
+      use: "Branding and premium custom look",
+    },
+  ];
+
+  const steps = [
+    "Send your boat model, deck photos, or dimensions.",
+    "We confirm pattern layout, colors, thickness, and logo details.",
+    "Production is completed with CNC cutting and marine adhesive backing.",
+    "Install locally or through your preferred dealer / marine shop.",
+  ];
+
+  const faqs = [
+    {
+      q: "What boats do you support?",
+      a: "We support common production boats, fishing boats, pontoons, jet skis, and fully custom deck layouts.",
+    },
+    {
+      q: "Can I order by boat model?",
+      a: "Yes. For popular models, we can often work from model information or existing templates. For custom accuracy, deck measurements or scans are preferred.",
+    },
+    {
+      q: "What thickness and density do you offer?",
+      a: "Typical options include 5mm, 6mm, and multi-layer EVA configurations depending on comfort, appearance, and application.",
+    },
+    {
+      q: "Do you work with dealers?",
+      a: "Yes. We support marine shops, installers, detailers, and regional resellers with repeat-order workflows.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900">
+      <header className="border-b bg-white/90 backdrop-blur sticky top-0 z-50">
+        <div className="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between">
+          <div>
+            <div className="text-2xl font-bold tracking-tight">OceanDeck EVA</div>
+            <div className="text-sm text-slate-500">Custom Marine Flooring</div>
+          </div>
+          <nav className="hidden md:flex items-center gap-6 text-sm">
+            <a href="#products" className="hover:text-slate-600">Products</a>
+            <a href="#process" className="hover:text-slate-600">Process</a>
+            <a href="#dealers" className="hover:text-slate-600">Dealers</a>
+            <a href="#faq" className="hover:text-slate-600">FAQ</a>
+            <a
+              href="#quote"
+              className="rounded-2xl border px-4 py-2 font-medium shadow-sm hover:bg-slate-100"
+            >
+              Get Quote
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-slate-800 to-slate-700 text-white">
+        <div className="mx-auto max-w-7xl px-6 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <div className="inline-flex rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium mb-5">
+              Premium EVA Boat Flooring · OEM / Dealer / Retail
+            </div>
+            <h1 className="text-4xl md:text-6xl font-bold leading-tight">
+              Custom EVA boat mats built for grip, comfort, and a clean premium finish.
+            </h1>
+            <p className="mt-5 text-base md:text-lg text-slate-200 max-w-xl leading-7">
+              We design and produce marine-grade EVA flooring for boats, jet skis, swim platforms, and full deck refits.
+              Fast quoting, custom layouts, routed logos, and installer-friendly delivery.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href="#quote"
+                className="rounded-2xl bg-white text-slate-900 px-5 py-3 font-semibold shadow-lg hover:opacity-90"
+              >
+                Request a Quote
+              </a>
+              <a
+                href="#products"
+                className="rounded-2xl border border-white/30 px-5 py-3 font-semibold hover:bg-white/10"
+              >
+                View Products
+              </a>
+            </div>
+            <div className="mt-8 grid grid-cols-3 gap-4 max-w-lg text-sm">
+              <div className="rounded-2xl bg-white/10 p-4">
+                <div className="text-2xl font-bold">Non-Slip</div>
+                <div className="text-slate-300 mt-1">Safer marine traction</div>
+              </div>
+              <div className="rounded-2xl bg-white/10 p-4">
+                <div className="text-2xl font-bold">UV Stable</div>
+                <div className="text-slate-300 mt-1">Outdoor durability</div>
+              </div>
+              <div className="rounded-2xl bg-white/10 p-4">
+                <div className="text-2xl font-bold">Custom Cut</div>
+                <div className="text-slate-300 mt-1">Boat-fit precision</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div className="rounded-3xl bg-white/10 p-4 shadow-2xl backdrop-blur">
+              <div className="aspect-[4/3] rounded-2xl bg-gradient-to-br from-slate-200 to-slate-400 p-6 text-slate-900 flex flex-col justify-between">
+                <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-700">Featured Layout</div>
+                <div>
+                  <div className="text-3xl font-bold">Custom Deck Package</div>
+                  <div className="mt-2 text-slate-700">Two-tone brushed EVA · Routed logo · Marine adhesive backing</div>
+                </div>
+                <div className="grid grid-cols-2 gap-3 text-sm">
+                  <div className="rounded-xl bg-white/70 p-3">Fishing Boats</div>
+                  <div className="rounded-xl bg-white/70 p-3">Pontoon Boats</div>
+                  <div className="rounded-xl bg-white/70 p-3">Jet Skis</div>
+                  <div className="rounded-xl bg-white/70 p-3">Yacht Platforms</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-16">
+        <div className="grid md:grid-cols-3 gap-6">
+          {features.map((item) => (
+            <div key={item.title} className="rounded-3xl bg-white p-6 shadow-sm border">
+              <h3 className="text-xl font-semibold">{item.title}</h3>
+              <p className="mt-3 text-slate-600 leading-7">{item.description}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="products" className="bg-white border-y">
+        <div className="mx-auto max-w-7xl px-6 py-16">
+          <div className="max-w-2xl">
+            <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">Product Range</div>
+            <h2 className="mt-3 text-3xl md:text-4xl font-bold">Solutions for boat owners, installers, and marine shops</h2>
+            <p className="mt-4 text-slate-600 leading-7">
+              Choose from full custom kits, swim platform sets, PWC traction mats, and routed logo designs for premium marine branding.
+            </p>
+          </div>
+
+          <div className="mt-10 grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+            {products.map((product) => (
+              <div key={product.name} className="rounded-3xl border bg-slate-50 p-6 shadow-sm">
+                <div className="aspect-[4/3] rounded-2xl bg-gradient-to-br from-slate-300 to-slate-500 mb-5" />
+                <h3 className="text-xl font-semibold">{product.name}</h3>
+                <div className="mt-3 text-sm text-slate-500">{product.spec}</div>
+                <div className="mt-2 text-slate-700">{product.use}</div>
+                <button className="mt-5 rounded-2xl border px-4 py-2 text-sm font-medium hover:bg-white">
+                  Ask About This
+                </button>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="process" className="mx-auto max-w-7xl px-6 py-16">
+        <div className="grid lg:grid-cols-2 gap-10 items-start">
+          <div>
+            <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">How It Works</div>
+            <h2 className="mt-3 text-3xl md:text-4xl font-bold">From boat model to finished EVA flooring</h2>
+            <p className="mt-4 text-slate-600 leading-7">
+              Our workflow is designed for quick quoting and clean execution, whether you are ordering one custom boat set or handling ongoing dealer installs.
+            </p>
+          </div>
+          <div className="space-y-4">
+            {steps.map((step, idx) => (
+              <div key={step} className="rounded-3xl bg-white border p-5 shadow-sm flex gap-4">
+                <div className="h-10 w-10 shrink-0 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold">
+                  {idx + 1}
+                </div>
+                <div className="pt-2 text-slate-700 leading-7">{step}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="dealers" className="bg-slate-900 text-white">
+        <div className="mx-auto max-w-7xl px-6 py-16 grid lg:grid-cols-2 gap-10 items-center">
+          <div>
+            <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Dealer Program</div>
+            <h2 className="mt-3 text-3xl md:text-4xl font-bold">Built for installers, detailers, and marine customization shops</h2>
+            <p className="mt-4 text-slate-300 leading-7">
+              Expand your local marine service offering with custom EVA flooring. We support dealer inquiries, repeat template workflows, and private-label opportunities.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <div className="rounded-2xl bg-white/10 px-4 py-3">Repeatable production</div>
+              <div className="rounded-2xl bg-white/10 px-4 py-3">Custom logo routing</div>
+              <div className="rounded-2xl bg-white/10 px-4 py-3">Regional reseller support</div>
+            </div>
+          </div>
+          <div className="rounded-3xl bg-white text-slate-900 p-8 shadow-2xl">
+            <h3 className="text-2xl font-bold">Why marine businesses work with us</h3>
+            <ul className="mt-6 space-y-4 text-slate-700 leading-7">
+              <li>• Clean premium appearance for upsell installs</li>
+              <li>• Stable marine-grade materials for outdoor use</li>
+              <li>• Suitable for common models and custom jobs</li>
+              <li>• Efficient quoting and design communication</li>
+            </ul>
+            <button className="mt-8 rounded-2xl bg-slate-900 text-white px-5 py-3 font-semibold hover:opacity-90">
+              Become a Dealer
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" className="mx-auto max-w-5xl px-6 py-16">
+        <div className="text-center">
+          <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">FAQ</div>
+          <h2 className="mt-3 text-3xl md:text-4xl font-bold">Common questions</h2>
+        </div>
+        <div className="mt-10 space-y-4">
+          {faqs.map((item) => (
+            <div key={item.q} className="rounded-3xl bg-white border p-6 shadow-sm">
+              <h3 className="text-lg font-semibold">{item.q}</h3>
+              <p className="mt-3 text-slate-600 leading-7">{item.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="quote" className="mx-auto max-w-7xl px-6 pb-20">
+        <div className="rounded-[2rem] bg-gradient-to-br from-slate-800 to-slate-950 text-white p-8 md:p-12 grid lg:grid-cols-2 gap-10 shadow-2xl">
+          <div>
+            <div className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400">Get Started</div>
+            <h2 className="mt-3 text-3xl md:text-4xl font-bold">Request a quote for your EVA boat flooring project</h2>
+            <p className="mt-4 text-slate-300 leading-7">
+              Send your boat model, deck size, target colors, and any logo request. We can prepare a fast quote for retail, custom, or dealer orders.
+            </p>
+          </div>
+
+          <form className="grid gap-4">
+            <input className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 outline-none placeholder:text-slate-400" placeholder="Name" />
+            <input className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 outline-none placeholder:text-slate-400" placeholder="Email" />
+            <input className="rounded-2xl border border-white/15 bg-white/10 px-4 py-3 outline-none placeholder:text-slate-400" placeholder="Boat Model / Project Type" />
+            <textarea className="min-h-[120px] rounded-2xl border border-white/15 bg-white/10 px-4 py-3 outline-none placeholder:text-slate-400" placeholder="Tell us your size, color, thickness, or dealer requirement" />
+            <button type="button" className="rounded-2xl bg-white text-slate-900 px-5 py-3 font-semibold hover:opacity-90">
+              Submit Inquiry
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <footer className="border-t bg-white">
+        <div className="mx-auto max-w-7xl px-6 py-10 flex flex-col md:flex-row gap-4 md:items-center md:justify-between">
+          <div>
+            <div className="font-bold text-lg">OceanDeck EVA</div>
+            <div className="text-sm text-slate-500">Custom Marine Flooring for Boats, Jet Skis, and Swim Platforms</div>
+          </div>
+          <div className="text-sm text-slate-500">© 2026 OceanDeck EVA. All rights reserved.</div>
+        </div>
+      </footer>
+    </div>
+  );
+}
